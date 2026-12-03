@@ -30,17 +30,34 @@ Each contract entry includes:
 - Opcode sequence
 - One-hot encoded vulnerability label (non-vulnerable, greedy, etc.)
 
-### Citation
-If you use VASCOT or the provided dataset in your work, please cite:
+### Publications and citation
 
-<pre> @inproceedings{balci2023accelerating,
-  title={Accelerating smart contract vulnerability scan using transformers},
-  author={Balci, Emre and Yilmaz, Gorkem and Uzunoglu, Anil and Soyak, Ece Gelal},
-  booktitle={2023 IEEE Asia-Pacific Conference on Computer Science and Data Engineering (CSDE)},
-  pages={1--6},
-  year={2023},
-  organization={IEEE}
-} </pre>
+If you use VASCOT or its accompanying datasets, cite the publication that describes the method or dataset you used.
+
+- **Journal article** — Emre Balci, Timucin Aydede, Gorkem Yilmaz, and Ece Gelal Soyak (2026). [Examining the effectiveness of transformer-based smart contract vulnerability scan](https://doi.org/10.1016/j.jss.2025.112593). *Journal of Systems and Software*, 231, article 112593.
+- **Conference paper** — Emre Balci, Gorkem Yilmaz, Anil Uzunoglu, and Ece Gelal Soyak (2023). [Accelerating Smart Contract Vulnerability Scan Using Transformers](https://doi.org/10.1109/CSDE59766.2023.10487756). *2023 IEEE Asia-Pacific Conference on Computer Science and Data Engineering (CSDE)*, pp. 1–6.
+
+```bibtex
+@article{balci2026examining,
+  author = {Balci, Emre and Aydede, Timucin and Yilmaz, Gorkem and Soyak, Ece Gelal},
+  title = {Examining the effectiveness of transformer-based smart contract vulnerability scan},
+  journal = {Journal of Systems and Software},
+  volume = {231},
+  pages = {112593},
+  year = {2026},
+  doi = {10.1016/j.jss.2025.112593}
+}
+
+@inproceedings{balci2023accelerating,
+  author = {Balci, Emre and Yilmaz, Gorkem and Uzunoglu, Anil and Soyak, Ece Gelal},
+  title = {Accelerating Smart Contract Vulnerability Scan Using Transformers},
+  booktitle = {2023 IEEE Asia-Pacific Conference on Computer Science and Data Engineering (CSDE)},
+  pages = {1--6},
+  year = {2023},
+  organization = {IEEE},
+  doi = {10.1109/CSDE59766.2023.10487756}
+}
+```
 
 ### Contributions
 Contributions to the vulnerability scanner are welcome. If you find a bug or want to suggest an improvement, please open an issue on this GitHub repository.
