@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: "If you use VASCOT, please cite the publication that describes the method or dataset you used."
+title: VASCOT
+type: software
+authors:
+  - name: VASCOT contributors
+repository-code: https://github.com/emrbalc/VASCOT
+license: MIT
+preferred-citation:
+  type: article
+  title: Examining the effectiveness of transformer-based smart contract vulnerability scan
+  authors:
+    - family-names: Balci
+      given-names: Emre
+      orcid: https://orcid.org/0000-0003-2724-7604
+    - family-names: Aydede
+      given-names: Timucin
+    - family-names: Yilmaz
+      given-names: Gorkem
+    - family-names: Soyak
+      given-names: Ece Gelal
+  journal: Journal of Systems and Software
+  volume: 231
+  year: 2026
+  notes: "Article 112593"
+  doi: 10.1016/j.jss.2025.112593
+references:
+  - type: conference-paper
+    title: Accelerating Smart Contract Vulnerability Scan Using Transformers
+    authors:
+      - family-names: Balci
+        given-names: Emre
+        orcid: https://orcid.org/0000-0003-2724-7604
+      - family-names: Yilmaz
+        given-names: Gorkem
+      - family-names: Uzunoglu
+        given-names: Anil
+      - family-names: Soyak
+        given-names: Ece Gelal
+    collection-title: 2023 IEEE Asia-Pacific Conference on Computer Science and Data Engineering (CSDE)
+    start: 1
+    end: 6
+    year: 2023
+    doi: 10.1109/CSDE59766.2023.10487756
